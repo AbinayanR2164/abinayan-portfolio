@@ -178,7 +178,7 @@ function App() {
             </div>
             <div className="stats-grid">
               <div className="stat"><strong>8.0</strong><span>CGPA / 10</span></div>
-              <div className="stat"><strong>8+</strong><span>Months Internship</span></div>
+              <div className="stat"><strong>18</strong><span>Months Full-Time + Internship</span></div>
               <div className="stat"><strong>4</strong><span>Featured Projects</span></div>
               <div className="stat"><strong>3</strong><span>Certifications</span></div>
             </div>
