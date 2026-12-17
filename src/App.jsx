@@ -47,11 +47,12 @@ const experience = [
   {
     company: '7 Dreamz',
     location: 'Madurai',
-    role: 'Web Development Intern',
-    duration: '8 Months',
+    role: 'Web Development Intern → Full-Time Web Developer',
+    duration: '18 Months',
     bullets: [
-      'Contributed to live web development projects using PHP, MySQL, HTML and CSS, handling both front-end and back-end logic.',
-      'Collaborated with the development team on debugging, feature implementation and version control, gaining exposure to real client requirements.'
+      'Developed and maintained web applications using PHP, Django, MySQL, JavaScript, HTML5, and CSS3, with REST API development and integration.',
+      'Handled backend functionality, SQL and database management with SQLAlchemy ORM, testing, and debugging.',
+      'Used Git and GitHub on Linux, participated in code reviews, and followed SDLC practices.'
     ]
   }
 ];
